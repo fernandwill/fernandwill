@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Fernand William Citra</h1>
 
 <p align="center">
-  Head of Information Technology, building practical software for real businesses.
+  Head of Information Technology / Founding Engineer, building practical software for real businesses.
 </p>
 
 <p align="center">
@@ -12,11 +12,11 @@
 
 ## About
 
-I'm a full-stack software engineer based in Medan, Indonesia.
+I'm a full-stack software engineer based in Indonesia.
 
 Focused on turning real business challenges into practical, reliable software.
 
-- Currently Head of Information Technology at PRUaini Group
+- Currently Head of Information Technology / Founding Engineer at one of Indonesia's leading insurance company.
 - Building systems for **~8000 insurance sales representatives** (or as we call them, agents)
 
 ## Technical Focus
@@ -35,9 +35,9 @@ Focused on turning real business challenges into practical, reliable software.
 
 ## Featured Work
 
-### PRUaini Portal
+### *Work Redacted due to NDA*
 
-AI-assisted operations and learning management platform for a major Indonesian insurance agency.
+AI-assisted operations and learning management platform for a major Indonesian insurance company.
 
 - Built and operated the platform end-to-end with full ownership
 - Built for **~8000 agents**
